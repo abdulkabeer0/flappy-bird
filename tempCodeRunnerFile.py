@@ -1,0 +1,1 @@
+self.bird.rect.left > self.pipes[0].rect_down.left
